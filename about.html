@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about CHRISTY’S Fashion Hub and send us a fashion enquiry.">
+  <title>About & Contact | CHRISTY’S Fashion Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CHRISTY’S Fashion Hub home">
+      <span class="brand-mark">C</span>
+      <span>CHRISTY’S <small>FASHION HUB</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#collections">Collections</a>
+      <a class="active" href="about.html">About Us</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <p class="eyebrow">OUR STORY</p>
+      <h1>Good style starts<br><em>with you.</em></h1>
+      <p>Get to know CHRISTY’S Fashion Hub and tell us what you are looking for.</p>
+    </section>
+
+    <section class="about-layout section-pad">
+      <div class="about-photo">
+        <img src="images/occasion-dresses.webp" alt="Occasion dresses available at CHRISTY’S Fashion Hub">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">ABOUT CHRISTY’S FASHION HUB</p>
+        <h2>We believe style should feel <em>like you.</em></h2>
+        <p>CHRISTY’S Fashion Hub is a clothing business created around self-expression, confidence and the joy of finding an outfit you love.</p>
+        <p>Our goal is to make discovering fashion simple and enjoyable. Whether you are looking for an everyday outfit or something for a special occasion, get in touch and let us help you explore your options.</p>
+        <div class="mission-box"><strong>Our mission</strong><p>To make fashion more enjoyable by helping customers discover clothing that reflects their personal style.</p></div>
+        <div class="mission-box"><strong>Our vision</strong><p>To grow into a trusted fashion destination known for style, service and customer satisfaction.</p></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-intro">
+        <p class="eyebrow">LET’S TALK FASHION</p>
+        <h2>Have a question?<br><em>We’re listening.</em></h2>
+        <p>Send us an enquiry about clothing, sizes, prices or availability. Complete the form and we’ll show you a confirmation.</p>
+        <div class="contact-detail"><span>BUSINESS</span><strong>CHRISTY’S Fashion Hub</strong></div>
+        <div class="contact-detail"><span>ENQUIRIES</span><strong>Use the form to send a message</strong></div>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <h3>Send an enquiry</h3>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" placeholder="Your name" required minlength="2">
+            <small class="error-message" id="name-error"></small>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            <small class="error-message" id="email-error"></small>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="interest">What are you interested in?</label>
+          <select id="interest" name="interest" required>
+            <option value="">Choose a category</option>
+            <option>Everyday style</option>
+            <option>Chic & classic</option>
+            <option>Statement looks</option>
+            <option>Other enquiry</option>
+          </select>
+          <small class="error-message" id="interest-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you are looking for..." required minlength="10"></textarea>
+          <small class="error-message" id="message-error"></small>
+        </div>
+        <button class="button button-gold submit-button" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        <p class="form-disclaimer">Demo form: it validates your details in the browser but does not send or store messages.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-light" href="index.html"><span class="brand-mark">C</span><span>CHRISTY’S <small>FASHION HUB</small></span></a>
+    <p>Style that speaks. Fashion that inspires.</p>
+    <span>© <span class="current-year"></span> CHRISTY’S Fashion Hub</span>
+  </footer>
+</body>
+</html>
